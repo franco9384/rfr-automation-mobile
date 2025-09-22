@@ -1,0 +1,4 @@
+apply plugin: 'java'
+dependencies {
+    implementation 'org.testng:testng:7.10.2'
+}

@@ -1,0 +1,7 @@
+apply plugin: 'java-library'
+
+dependencies {
+    implementation project(':rfr-automation-common')
+    implementation 'junit:junit:4.13.1'
+    implementation 'org.testng:testng:7.1.0'
+}

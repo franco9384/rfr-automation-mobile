@@ -1,0 +1,52 @@
+allprojects {
+    group = 'com.automation'
+    version = '1.0.0'
+
+    repositories {
+        mavenCentral()
+    }
+}
+
+subprojects {
+    apply plugin: 'java' // o 'java-library' según el módulo
+
+    dependencies {
+        // 📦 Dependencias comunes para todos los módulos
+        implementation 'com.fasterxml.jackson.core:jackson-databind:2.10.3'
+        implementation 'org.projectlombok:lombok:1.18.22'
+        annotationProcessor 'org.projectlombok:lombok:1.18.22'
+        testImplementation 'org.projectlombok:lombok:1.18.22'
+        testAnnotationProcessor 'org.projectlombok:lombok:1.18.22'
+
+        implementation 'io.appium:java-client:9.2.2'
+        implementation 'org.seleniumhq.selenium:selenium-java:4.19.0'
+
+        implementation 'org.springframework.boot:spring-boot-starter:2.7.0'
+        implementation 'org.springframework.boot:spring-boot-starter-websocket:2.7.0'
+        implementation 'org.springframework:spring-messaging:5.3.1'
+        implementation 'org.springframework:spring-web:5.3.1'
+
+        implementation 'com.jayway.jsonpath:json-path:2.9.0'
+        implementation 'com.google.code.gson:gson:2.10.1'
+        implementation 'org.json:json:20240303'
+
+        implementation 'net.lightbody.bmp:browsermob-core:2.1.5'
+        implementation 'org.slf4j:slf4j-api:2.0.7'
+        implementation 'org.slf4j:slf4j-simple:2.0.7'
+        implementation 'com.google.code.gson:gson:2.10.1'
+        implementation 'com.jayway.jsonpath:json-path:2.8.0'
+        testImplementation  'org.testng:testng:7.10.2'
+    }
+
+    test {
+        useTestNG() {
+            def testngFile = file("${project.projectDir}/src/test/resources/testng.xml")
+            if (testngFile.exists()) {
+                suites testngFile
+                println "✅ Ejecutando TestNG suite para módulo ${project.name}: ${testngFile}"
+            } else {
+                println "⚠️ No se encontró testng.xml en ${project.name}, se usará configuración por defecto."
+            }
+        }
+    }
+}

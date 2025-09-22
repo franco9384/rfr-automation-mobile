@@ -1,0 +1,55 @@
+{
+  "automationRequest": {
+    "requireReport": false,
+    "vertical": "automation",
+    "reportOptions": {
+      "requireImages": true,
+      "requireVideoAttachments": true,
+      "requireAppiumServerLog": true
+    },
+    "suite": {
+      "name": "Example Automation Android",
+      "version": "V0",
+      "vertical": "automation",
+      "tests": {
+        "classBundle": [
+          {
+            "parent": "examples",
+            "children": [
+              "Autologin"
+            ],
+            "subdivisionPrefixCode": "",
+            "packagePath": "com.automation",
+            "platformName": "android"
+          }
+        ]
+      }
+    },
+    "deviceInfo": {
+      "devices": [
+        {
+          "capabilities": {
+            "noReset": true,
+            "appPackage": "com.grability.rappi",
+            "appActivity": "com.grability.app.splash.SplashActivity",
+            "deviceName": "Android",
+            "automationName": "UiAutomator2",
+            "farmHubType": "DISTRIBUTED",
+            "platformName": "android",
+            "udid": "1be63b7",
+            "ip": "localhost",
+            "port": "4723",
+            "isProxyEnabled": false,
+            "fullReset": false,
+            "vertical": "automation",
+            "autograntPermissions": true
+          }
+        }
+      ]
+    },
+    "jiraCycle": {
+      "cycleKeyId": "RPP-AUT-1",
+      "projectKey": "RPP"
+    }
+  }
+}

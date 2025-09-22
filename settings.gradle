@@ -1,0 +1,5 @@
+rootProject.name = 'rfr-automation-mobile'
+
+include 'rfr-automation-common'
+include 'rfr-automation-mobile-android'
+include 'rfr-automation-mobile-ios'

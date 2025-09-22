@@ -1,0 +1,17 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.automation'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.13.0")
+    implementation project(':rfr-automation-common')
+    implementation project(':rfr-automation-mobile-android')
+    implementation project(':rfr-automation-mobile-ios')
+}
