@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/rfr-automation-common/rfr-automation-mobile.rfr-automation-common.main.iml" filepath="$PROJECT_DIR$/.idea/modules/rfr-automation-common/rfr-automation-mobile.rfr-automation-common.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/rfr-automation-mobile-android/rfr-automation-mobile.rfr-automation-mobile-android.main.iml" filepath="$PROJECT_DIR$/.idea/modules/rfr-automation-mobile-android/rfr-automation-mobile.rfr-automation-mobile-android.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/rfr-automation-mobile-ios/rfr-automation-mobile.rfr-automation-mobile-ios.main.iml" filepath="$PROJECT_DIR$/.idea/modules/rfr-automation-mobile-ios/rfr-automation-mobile.rfr-automation-mobile-ios.main.iml" />
+    </modules>
+  </component>
+</project>

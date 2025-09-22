@@ -40,3 +40,7 @@ public class PageAutologin_V0 {
         softAssert.assertAll(); // ejecuta las aserciones acumuladas
     }
 }
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
